@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1240" viewBox="0 0 1100 1240"><title>Zgoda na montaż klimatyzacji w bloku – krok po kroku</title>
+<defs>
+<pattern id="brass" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#d9b25a"/><line x1="0" y1="0" x2="0" y2="14" stroke="#b8903c" stroke-width="2"/></pattern>
+<pattern id="water" width="40" height="20" patternUnits="userSpaceOnUse"><rect width="40" height="20" fill="#d6ecfb"/><path d="M0 10 Q10 4 20 10 T40 10" fill="none" stroke="#8cc4ea" stroke-width="2"/></pattern>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1565c0"/></marker>
+<marker id="ard" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1c2f40"/></marker>
+</defs>
+<rect x="0" y="0" width="1100" height="1240" fill="#fff" />
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1100" height="120" fill="#1c2f40" />
+<text x="40" y="58" font-size="40" font-weight="700" fill="#fff" text-anchor="start">Zgoda na montaż klimatyzacji w bloku – krok po kroku</text>
+<text x="40" y="98" font-size="25" font-weight="400" fill="#cfdbe5" text-anchor="start">Schemat postępowania. Rysunek poglądowy.</text>
+<rect x="150" y="170" width="800" height="130" fill="#f4f7fa" stroke="#8d9aa6" stroke-width="3" rx="14"/>
+<circle cx="212" cy="235.0" r="38" fill="#1c2f40"/>
+<text x="212" y="248.0" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="275" y="226" font-size="32" font-weight="700" fill="#172b3a" text-anchor="start">Ustal, kto zarządza budynkiem</text>
+<text x="275" y="268" font-size="25" font-weight="400" fill="#3d5263" text-anchor="start">wspólnota, spółdzielnia lub inny zarządca</text>
+<line x1="550.0" y1="300" x2="550.0" y2="334" stroke="#1c2f40" stroke-width="4"/>
+<path d="M538.0 324 L550.0 338 L562.0 324 Z" fill="#1c2f40"/>
+<rect x="150" y="340" width="800" height="130" fill="#f4f7fa" stroke="#8d9aa6" stroke-width="3" rx="14"/>
+<circle cx="212" cy="405.0" r="38" fill="#1c2f40"/>
+<text x="212" y="418.0" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="275" y="396" font-size="32" font-weight="700" fill="#172b3a" text-anchor="start">Zapytaj o regulamin lub uchwały</text>
+<text x="275" y="438" font-size="25" font-weight="400" fill="#3d5263" text-anchor="start">dopuszczalne miejsca i wymagane dokumenty</text>
+<line x1="550.0" y1="470" x2="550.0" y2="504" stroke="#1c2f40" stroke-width="4"/>
+<path d="M538.0 494 L550.0 508 L562.0 494 Z" fill="#1c2f40"/>
+<rect x="150" y="510" width="800" height="130" fill="#f4f7fa" stroke="#8d9aa6" stroke-width="3" rx="14"/>
+<circle cx="212" cy="575.0" r="38" fill="#1c2f40"/>
+<text x="212" y="588.0" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="275" y="566" font-size="32" font-weight="700" fill="#172b3a" text-anchor="start">Wybierz miejsce jednostki zewnętrznej</text>
+<text x="275" y="608" font-size="25" font-weight="400" fill="#3d5263" text-anchor="start">elewacja, balkon, loggia albo dach</text>
+<line x1="550.0" y1="640" x2="550.0" y2="674" stroke="#1c2f40" stroke-width="4"/>
+<path d="M538.0 664 L550.0 678 L562.0 664 Z" fill="#1c2f40"/>
+<rect x="150" y="680" width="800" height="130" fill="#f4f7fa" stroke="#8d9aa6" stroke-width="3" rx="14"/>
+<circle cx="212" cy="745.0" r="38" fill="#1c2f40"/>
+<text x="212" y="758.0" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="275" y="736" font-size="32" font-weight="700" fill="#172b3a" text-anchor="start">Przygotuj i złóż wniosek</text>
+<text x="275" y="778" font-size="25" font-weight="400" fill="#3d5263" text-anchor="start">miejsce montażu, karta urządzenia, skropliny</text>
+<line x1="550.0" y1="810" x2="550.0" y2="844" stroke="#1c2f40" stroke-width="4"/>
+<path d="M538.0 834 L550.0 848 L562.0 834 Z" fill="#1c2f40"/>
+<rect x="150" y="850" width="800" height="130" fill="#f4f7fa" stroke="#8d9aa6" stroke-width="3" rx="14"/>
+<circle cx="212" cy="915.0" r="38" fill="#1c2f40"/>
+<text x="212" y="928.0" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="275" y="906" font-size="32" font-weight="700" fill="#172b3a" text-anchor="start">Poczekaj na decyzję</text>
+<text x="275" y="948" font-size="25" font-weight="400" fill="#3d5263" text-anchor="start">wspólnota: zwykle uchwała · spółdzielnia: pisemna zgoda</text>
+<line x1="550.0" y1="980" x2="550.0" y2="1014" stroke="#1c2f40" stroke-width="4"/>
+<path d="M538.0 1004 L550.0 1018 L562.0 1004 Z" fill="#1c2f40"/>
+<rect x="150" y="1020" width="800" height="130" fill="#eaf4ec" stroke="#8d9aa6" stroke-width="3" rx="14"/>
+<circle cx="212" cy="1085.0" r="38" fill="#1c2f40"/>
+<text x="212" y="1098.0" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="275" y="1076" font-size="32" font-weight="700" fill="#172b3a" text-anchor="start">Montaż po otrzymaniu zgody</text>
+<text x="275" y="1118" font-size="25" font-weight="400" fill="#3d5263" text-anchor="start">zgodnie z warunkami zgody</text>
+<text x="40" y="1212" font-size="23" font-weight="400" fill="#6b7c8a" text-anchor="start">NURTEX · Wrocław · rysunek poglądowy</text>
+</g></svg>
