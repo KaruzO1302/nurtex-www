@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://serwis-wentylacji-wroclaw.pl/blog</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -195,6 +195,12 @@
   <url>
     <loc>https://serwis-wentylacji-wroclaw.pl/blog/jak-przygotowac-wentylacje-w-biurze-do-sezonu</loc>
     <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
+  <url>
+    <loc>https://serwis-wentylacji-wroclaw.pl/blog/naprawa-wentylacji-wroclaw-objawy-usterek</loc>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
